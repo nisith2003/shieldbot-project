@@ -1,0 +1,16 @@
+python-dotenv
+pandas
+numpy
+pyyaml
+ipykernel
+openai
+langchain
+langchain-core
+langchain-openai
+langchain-chroma
+langchain-community
+chromadb
+rank-bm25
+sentence-transformers
+gradio
+langchain-text-splitters

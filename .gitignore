@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# Course materials (Noob Dev property, must not be uploaded)
+data/
+
+# Generated locally
+chroma_db/
+logs/
+results/eval_per_question.csv
+
+# Notebook / OS noise
+.ipynb_checkpoints/
+.DS_Store
